@@ -1,0 +1,17 @@
+# --- Backend (PHP) ---
+car_cemeng_api/koneksi.php
+car_cemeng_api/uploads/
+car_cemeng_api/*.log
+
+# --- Frontend (Flutter) ---
+Front end/.dart_tool/
+Front end/.packages
+Front end/.pub-cache/
+Front end/.pub/
+Front end/build/
+Front end/.vscode/
+Front end/.idea/
+
+# --- Umum ---
+.DS_Store
+Thumbs.db
